@@ -1,7 +1,7 @@
 package model;
 
 /**
- * Masadaki siparislerin mutfak asamasini gosterir.
+ * Siparişin mutfak ve servis durumlarını temsil eden Enum (Bölüm 13 Bonus).
  */
 public enum SiparisDurumu {
     ALINDI,

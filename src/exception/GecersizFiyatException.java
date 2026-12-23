@@ -1,14 +1,11 @@
 package exception;
 
 /**
- * Fiyat, maas veya indirim orani mantiksiz girildiginde firlatilir.
+ * Ürün fiyatı veya indirim oranı negatif/geçersiz girildiğinde
+ * fırlatılan Unchecked (RuntimeException) hata sınıfı.
  */
 public class GecersizFiyatException extends RuntimeException {
-
-    // hatali fiyat bilgisini aciklayan mesajla exception olusturur
     public GecersizFiyatException(String mesaj) {
         super(mesaj);
     }
 }
-
-//abcdefg
